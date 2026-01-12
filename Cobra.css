@@ -1,0 +1,96 @@
+#calculater_main {
+    height: 550px;
+    width: 400px;
+    border: 7px solid white;
+}
+
+#main {
+    background-color: rgb(76, 139, 235);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 700px;
+}
+
+#background {
+    margin-top: 100px;
+    margin-left: 100px;
+    width: 700px;
+}
+
+#display {
+    width: 350px;
+    border: 4px solid white;
+    height: 70px;
+}
+
+#calculater_main2 {
+    margin-top: 23px;
+    margin-left: 18px;
+    height: 500px;
+    width: 350px;
+}
+
+#button_main {
+    width: 325px;
+    height: 410px;
+    margin-top: 10px;
+    margin-left: 11px;
+}
+
+#num {
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    margin-top: 10px;
+    border: 0cap;
+    margin-left: 5px;
+    font-size: x-large;
+    box-shadow: 2px 3px 5px 0px rgb(44, 44, 44);
+    outline: none;
+}
+
+#num:active {
+    scale: 0.90;
+}
+
+body {
+    background-color: rgb(76, 139, 235);
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.box {
+    border: 3px solid black;
+    height: 100px;
+    width: 2000px;
+    position: absolute;
+}
+
+#block1 {
+    background-color: crimson;
+    top: 30px;
+    left: -70px;
+    transform: rotateZ(-4deg);
+}
+
+#block2 {
+    background-color: green;
+    top: 400px;
+    left: -830px;
+    transform: rotateZ(-86deg);
+}
+
+#block3 {
+    background-color: rgb(255, 224, 47);
+    top: 400px;
+    left: -300px;
+    transform: rotateZ(95deg);
+}
+
+#block4 {
+    background-color: orange;
+    top: 760px;
+    left: -70px;
+    transform: rotateZ(4deg);
+}
